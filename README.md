@@ -1,2 +1,2 @@
-# TFI-QUZI
-TFI quzi
+# TFI-QUIZ
+TFI quiz
