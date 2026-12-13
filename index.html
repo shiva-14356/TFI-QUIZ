@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090711"><meta name="description" content="TFI QUIZ — The Telugu Cinema Challenge. Test your Telugu cinema knowledge.">
+  <title>TFI QUIZ — The Telugu Cinema Challenge</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="TFI Quiz home"><span class="brand-mark">T</span><span>TFI<span class="brand-accent">QUIZ</span><small>THE TELUGU CINEMA CHALLENGE</small></span></a>
+    <div class="top-actions"><div class="streak-pill">🔥 <span id="streak">0</span> DAY STREAK</div><button class="language-btn" id="languageBtn">తెలుగు</button></div>
+  </header>
+  <main>
+    <section class="hero" id="homeView">
+      <div class="hero-copy"><div class="eyebrow"><span class="pulse-dot"></span> THE ULTIMATE TOLLYWOOD QUIZ</div>
+        <h1>HOW WELL DO YOU<br>KNOW <span>TELUGU CINEMA?</span></h1>
+        <p class="hero-sub" id="heroSub">From timeless classics to today's blockbusters — prove you're a true TFI fan.</p>
+        <div class="hero-stats"><div><strong>10</strong><span>QUIZ MODES</span></div><i></i><div><strong>20s</strong><span>PER QUESTION</span></div><i></i><div><strong>4</strong><span>DIFFICULTIES</span></div></div>
+      </div>
+      <div class="hero-art"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="clapper"><div class="clapper-top">★ TFI ★ TFI ★ TFI ★</div><div class="clapper-body"><span>ROLL</span><b>CAMERA</b><span>ACTION</span></div></div><div class="floating-chip chip-one">🎬 BLOCKBUSTERS</div><div class="floating-chip chip-two">⭐ SUPER FAN</div></div>
+    </section>
+    <section class="dashboard" id="dashboard">
+      <div class="section-heading"><div><div class="eyebrow">CHOOSE YOUR BATTLE</div><h2>Pick a <span>Quiz Mode</span></h2></div><div class="best-score">🏆 BEST SCORE <b id="bestScore">0</b></div></div>
+      <div class="mode-grid" id="modeGrid"></div>
+      <div class="bottom-grid">
+        <section class="panel difficulty-panel"><div class="panel-title"><div><span class="eyebrow">SET YOUR LEVEL</span><h3>Difficulty</h3></div>⚡</div><div class="difficulty-options" id="difficultyOptions"><button class="difficulty active" data-level="Easy">Easy</button><button class="difficulty" data-level="Medium">Medium</button><button class="difficulty" data-level="Hard">Hard</button></div><p>Questions are selected according to your chosen level.</p></section>
+        <section class="panel progress-panel"><div class="panel-title"><div><span class="eyebrow">YOUR JOURNEY</span><h3>Player Stats</h3></div>📈</div><div class="stats-row"><div><b id="played">0</b><span>ROUNDS PLAYED</span></div><div><b id="accuracy">0%</b><span>ACCURACY</span></div><div><b id="totalPoints">0</b><span>TOTAL POINTS</span></div></div></section>
+      </div>
+    </section>
+    <section class="quiz-view hidden" id="quizView">
+      <div class="quiz-top"><button class="back-btn" id="exitQuiz">← <span>Exit quiz</span></button><div class="quiz-mode-label" id="quizModeLabel">MOVIE MCQ</div><div class="question-count" id="questionCount">01 / 10</div></div>
+      <div class="quiz-progress"><div id="progressFill"></div></div>
+      <div class="quiz-meta"><span id="difficultyLabel">EASY MODE</span><span class="timer" id="timer">◷ 20</span></div>
+      <article class="question-card"><div class="question-kicker">QUESTION <span id="questionNumber">01</span></div><div class="clue-visual hidden" id="clueVisual"></div><h2 id="questionText">Question goes here?</h2><p id="questionHint" class="question-hint"></p><div class="answers" id="answers"></div><div class="lifelines"><button id="fiftyBtn">✂ 50:50</button><button id="skipBtn">↷ Skip question</button><span id="lifeMessage"></span></div></article>
+      <div class="feedback hidden" id="feedback"></div><button class="primary-btn next-btn hidden" id="nextBtn">Next question <span>→</span></button>
+    </section>
+    <section class="result-view hidden" id="resultView"><div class="result-icon">🏆</div><div class="eyebrow">ROUND COMPLETED</div><h2 id="resultTitle">Cinema Champion!</h2><div class="score-ring"><div><strong id="finalScore">0</strong><span>POINTS</span></div></div><p id="resultMessage"></p><div class="result-stats"><div><b id="correctCount">0/10</b><span>CORRECT</span></div><div><b id="finalAccuracy">0%</b><span>ACCURACY</span></div><div><b id="earnedPoints">0</b><span>POINTS</span></div></div><button class="primary-btn" id="playAgain">Play again <span>↻</span></button><button class="text-btn" id="homeBtn">← Back to home</button></section>
+  </main>
+  <footer><span>© <span id="year"></span> TFI QUIZ</span><span>MADE FOR EVERY TELUGU CINEMA FAN 💜</span><a href="README.md">ABOUT</a></footer>
+  <script src="script.js"></script>
+</body></html>
